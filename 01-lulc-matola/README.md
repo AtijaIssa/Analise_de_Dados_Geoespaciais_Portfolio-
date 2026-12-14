@@ -41,7 +41,7 @@ Classes temáticas: vegetação aberta, infra-estruturas, vegetação densa, sol
 - Coeficiente Kappa: 0,86
 
 ## 7. Ferramentas utilizadas
-- **QGIS:** processamento e classificação das imagens
+- **QGIS:** processamento e classificação das imagens (Semi-automatic Classification Plugin)
 - **Python:** elaboração do gráfico
 
 ## 8. Aplicações
