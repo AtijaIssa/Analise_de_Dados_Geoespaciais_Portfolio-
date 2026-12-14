@@ -1,4 +1,3 @@
-Aqui está o texto completo, já com o mapa em JPG e as classes numa linha. Copia o bloco e substitui tudo no `README.md` do projecto:
 
 ```markdown
 # Uso e Cobertura do Solo na Cidade da Matola (2025)
