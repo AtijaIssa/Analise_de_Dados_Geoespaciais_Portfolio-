@@ -22,7 +22,7 @@ Classes temáticas: vegetação aberta, infra-estruturas, vegetação densa, sol
 
 **Amostras de treino:** 30 polígonos por classe (150 no total).
 
-**Validação:** Algumas amostras por classe, interpretadas com recurso a imagens do Google Earth.
+**Validação:** Algumas amostras por classe, interpretadas com recurso a imagens do Google Satélite. 
 
 ## 5. Resultados
 ![Mapa LULC da Matola](mapa_lulc_matola.jpg)
