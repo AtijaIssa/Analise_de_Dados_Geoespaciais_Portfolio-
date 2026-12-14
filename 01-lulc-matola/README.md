@@ -1,5 +1,5 @@
 
-```markdown
+
 # Uso e Cobertura do Solo na Cidade da Matola (2025)
 
 ## 1. Visão Geral
@@ -60,4 +60,3 @@ O projecto demonstra a aplicação da Detecção Remota e dos Sistemas de Inform
 **Área de estudo:** Cidade da Matola, Moçambique
 
 **Autora:** Atija Issa
-```
